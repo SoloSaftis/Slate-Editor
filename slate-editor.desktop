@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Slate Editor
+Comment=Edit text and source files
+Exec=slate-editor %F
+Icon=slate-editor
+Terminal=false
+Categories=Utility;TextEditor;
+MimeType=text/plain;text/markdown;text/x-rust;text/x-python;text/x-c;text/x-c++src;text/x-shellscript;application/json;

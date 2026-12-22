@@ -1,0 +1,67 @@
+New File|Start an empty tab. Choose Save to give it a name and location.
+Open File…|Pick one or more text files. Opening a file already in a tab switches to it.
+Open Folder…|In the floating Slate window, click a folder to select it or double-click to browse inside. Ctrl+L selects the path and Alt+Up goes to the parent. Open Folder shows the selected folder in the sidebar. Esc cancels.
+Save|Write the active tab using its chosen encoding and line endings. Review any warning about a file changed on disk.
+Save As…|Choose a new path for this tab. The old file stays on disk when you choose a different name.
+Set Encoding…|Choose how the next save writes bytes. UTF-8 works for most projects. BOM adds a signature. Windows-1252 cannot represent every character.
+Set Line Endings…|Preserve original breaks or convert on save. LF is common on Linux, CRLF on Windows. CR and LFCR support older files.
+Close File|Close the current tab or click its ×. Yes saves, No discards edits and Cancel leaves it open.
+Reopen Closed Tab|Bring back the most recently closed tab from this session.
+Exit|Close Slate after reviewing unsaved tabs. Press Esc to cancel. Enter activates the focused choice.
+Undo|Reverse the previous text edit in the focused document.
+Redo|Reapply an edit you just undid.
+Cut|Copy the selection to the clipboard and remove it from the document.
+Copy|Put selected text on the clipboard without changing the document.
+Paste|Insert clipboard text at the caret or replace the selection.
+Duplicate Line|Insert a second copy of the current line immediately below it.
+Select All|Select the complete contents of this document.
+Select Line|Select the current line so it can be copied, cut or replaced.
+Add Next Occurrence|Select a word or text, then repeat to add matching ranges. Type to edit them together. Esc removes extra selections.
+Select All Occurrences|Select all matching instances in the current document for a simultaneous edit.
+Split into Lines|Make a separate selection for each line of the selected block. Type to change them together.
+Find…|Search this tab. Aa matches case and .* enables regular expressions. Use Previous or Find to move between matches.
+Find in Files…|Search open tabs and the project folder, including unsaved buffers. Choose a result to jump to it. Stop cancels the search. Large or unreadable files may be skipped.
+Find Next|Go to the next match of the last search. At the end, continue from the beginning.
+Replace…|Enter a search and replacement. Replace updates the selected match and advances. Replace All changes this tab. In regex mode use $1 for the first capture.
+Single Column|Return to one editing pane while keeping the other tabs open.
+Two Columns|Show two files side by side. Click a pane to focus it and drag the divider to change their widths.
+Side Bar|Show or hide Open Files and Folders. Drag the outer edge for width and the bar between the lists for height.
+Minimap|Show a miniature document beside wide editing panes. Click or drag in it to scroll. Drag its inner edge to resize.
+Panel Sizes…|Click a number to type a size or drag the value. Set the left split as a percentage. Drag above Themes, project results and command lists to resize them.
+Reset Panel Sizes|Restore the default layout. Double-click a single divider to reset only that size.
+Show Tabs|Toggle the file strip. When hidden, switch files with the sidebar or Next File.
+Scroll Tabs|Keep tab widths and scroll the strip when crowded. Turn this off to fit more tabs by shrinking them.
+Show Full Path|Switch the title bar between the file name and its full location.
+Word Wrap|Wrap long lines at the pane edge without inserting new line breaks.
+Line Numbers|Toggle the numbered margin beside the document.
+Show Encoding|Display the current encoding in the status bar. Change it under File.
+Show Line Endings|Show the document line break format in the status bar. Change it under File.
+Indent Guides|Draw vertical lines at indentation levels to follow nested code.
+Solid Guides|Switch enabled indent guides between continuous and broken lines.
+Show Selected Spaces|Mark spaces inside selected text so invisible spacing is easier to inspect.
+Show Selected Tabs|Mark tab characters inside selected text to distinguish them from spaces.
+Underline Matching Brackets|Highlight matching delimiters near the caret. Match Brackets in Preferences controls insertion.
+Larger Font|Increase the code font by one step. Use Themes for overall interface size.
+Smaller Font|Decrease the code font by one step.
+Reset Font|Restore the initial code font size without changing the interface scale.
+Goto Anything…|Type part of a file name to narrow the project and open tabs, then click a result or press Enter.
+Goto Line…|Enter a line number starting at 1 and press Enter to jump there.
+Next File|Activate the next tab, wrapping back to the first.
+Previous File|Activate the preceding tab, wrapping to the last.
+Command Palette…|Search menu commands by name, group or shortcut. Enter runs the first match. Esc closes the palette.
+Auto Complete|Suggest words from the document and language keywords. Use the arrows, then Tab or Enter to insert. Esc dismisses.
+Sort Lines|Sort the entire document in ascending text order. This also affects lines outside a selection.
+Close Folder|Remove the project tree from the sidebar. Files on disk and open tabs stay intact.
+Themes…|Filter KDE and built-in schemes by name or source. Follow KDE tracks Plasma. Click a row to recolor the whole window. UI size changes the scale. Done or Esc closes the panel.
+Indent Using Spaces|Use spaces for indentation. Click Tab Size or Spaces in the status bar to choose 2, 4 or 8 columns.
+Auto Indent|Carry the previous line’s indentation onto a new line.
+Match Brackets|Insert closing delimiters as you type opening ones.
+User Guide|Search these explanations by command, menu or keyword. Press F1 to open the guide and Esc to close it.
+Keyboard Shortcuts|Filter commands with assigned keys. Use the menu name to find the same command with the mouse.
+MCP Server|Start or stop local HTTP access to this window, copy the URL or authenticated client configuration, and review recent calls. Choose stdio for a separate session.
+About Slate|Check the running Slate Editor version and its project address.
+Skip Occurrence|Press Ctrl+K then Ctrl+D within two seconds to move the newest selection to the next match, keeping earlier selections.
+Goto Definition|F12 searches declarations in tabs and the project folder by identifier. Choose among matches. From autocomplete, F12 opens the highlighted suggestion beside your code.
+Definition Beside|Open a matching declaration in the right pane. Ctrl+click a tab, file or Goto Anything result to open it alongside the active file. Ctrl+Enter works in Goto Anything.
+Find References|Shift+F12 lists whole-word matches for this identifier across open buffers and the project. Ctrl+click a result to open it beside the current tab.
+Project Symbols…|Ctrl+Shift+R lists common declarations in open buffers and the project. Filter by name or path. Ctrl+click to open beside your code.

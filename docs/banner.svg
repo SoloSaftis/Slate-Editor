@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs><linearGradient id="sky"><stop stop-color="#102739"/><stop offset="1" stop-color="#0a101d"/></linearGradient></defs>
+<rect width="1200" height="260" fill="url(#sky)" rx="26"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" x="54" y="48" width="164" height="164">
+<title>Slate Editor</title>
+<defs>
+<linearGradient id="base" x2="0.7" y2="1"><stop stop-color="#214766"/><stop offset="1" stop-color="#0a182e"/></linearGradient>
+<linearGradient id="ink" x2="0.3" y2="1"><stop stop-color="#9affef"/><stop offset="1" stop-color="#13bba9"/></linearGradient>
+</defs>
+<rect x="16" y="23" width="480" height="477" rx="121" fill="#0a182e"/>
+<rect x="16" y="12" width="480" height="477" rx="121" fill="url(#base)"/>
+<rect x="19" y="15" width="474" height="471" rx="118" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="5"/>
+
+<path fill="#041526" opacity=".45" d="M132 137Q132 104 165 104H302L391 193V389Q391 418 362 418H164Q132 418 132 386Z"/>
+<path fill="url(#ink)" d="M120 119Q120 86 153 86H292L382 176V373Q382 405 350 405H152Q120 405 120 373Z"/>
+<path fill="#008588" d="M292 86V151Q292 176 317 176H382Z"/>
+<path fill="none" stroke="#102e46" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" d="M195 211L247 260L195 309M281 309H321"/>
+</svg>
+
+<g font-family="DejaVu Sans,sans-serif">
+<text x="258" y="80" font-size="17" letter-spacing="4" fill="#63ebcf">LINUX   /   RUST</text>
+<text x="254" y="150" font-size="68" font-weight="bold" fill="#f7fbff">Slate Editor</text>
+<text x="258" y="198" font-size="23" fill="#cad3e4">Code, prose and everything in between.</text></g><rect x="894" y="50" width="67" height="11" rx="5" fill="#63ebcf"/><rect x="971" y="50" width="94" height="11" rx="5" fill="#b39aff"/><rect x="917" y="76" width="42" height="11" rx="5" fill="#b39aff"/><rect x="969" y="76" width="100" height="11" rx="5" fill="#7dbafb"/><rect x="1079" y="76" width="36" height="11" rx="5" fill="#ffc87c"/><rect x="940" y="102" width="91" height="11" rx="5" fill="#7dbafb"/><rect x="1041" y="102" width="100" height="11" rx="5" fill="#ffc87c"/><rect x="894" y="128" width="58" height="11" rx="5" fill="#ffc87c"/><rect x="962" y="128" width="53" height="11" rx="5" fill="#63ebcf"/><rect x="1025" y="128" width="98" height="11" rx="5" fill="#b39aff"/><rect x="917" y="154" width="116" height="11" rx="5" fill="#63ebcf"/><rect x="1043" y="154" width="35" height="11" rx="5" fill="#b39aff"/><rect x="940" y="180" width="40" height="11" rx="5" fill="#b39aff"/><rect x="990" y="180" width="109" height="11" rx="5" fill="#7dbafb"/><rect x="894" y="206" width="80" height="11" rx="5" fill="#7dbafb"/><rect x="984" y="206" width="60" height="11" rx="5" fill="#ffc87c"/></svg>

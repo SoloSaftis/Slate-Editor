@@ -1,0 +1,25 @@
+[package]
+name = "slate-editor"
+version = "0.6.0"
+license = "FSL-1.1-ALv2"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.37", default-features = false, features = ["default_fonts","glow","clipboard","x11","wayland"] }
+rfd = "0.18"
+image = { version = "0.25", default-features = false, features = ["png"] }
+regex = "1"
+tempfile = "3.27"
+two-face = { version = "0.5.3", default-features = false, features = ["syntect-onig"] }
+syntect = { version = "5.3", default-features = false, features = ["parsing", "regex-onig"] }
+serde_json = "1"
+axum = { version = "0.8", default-features = false, features = ["http1","tokio","json"] }
+tokio = { version = "1", features = ["macros","rt","net","sync","time"] }
+getrandom = "0.4"
+subtle = "2"
+
+[profile.dev]
+debug = 0
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "0.30.13"

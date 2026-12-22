@@ -1,0 +1,196 @@
+# Syntax detection
+
+Slate uses [syntect](https://github.com/trishume/syntect) with the [two-face](https://crates.io/crates/two-face) grammar set. See [grammar licenses](NOTICE.md). The 228 definitions include internal and embedded grammars. The following 190 have file associations. Matching tries the filename, compound suffixes and extension, then a shebang for unrecognized scripts. Aliases include JSONC, JSONL, GeoJSON, MDX and Containerfile.
+
+Files over 512 KiB or with lines over 16 KiB use plain text colors to limit parsing work. This does not change their content.
+
+- **Plain Text** — `txt`
+- **ASP** — `asa`
+- **HTML (ASP)** — `asp`
+- **ActionScript** — `as`
+- **AppleScript** — `applescript`, `script editor`
+- **Batch File** — `bat`, `cmd`
+- **NAnt Build File** — `build`
+- **C#** — `cs`, `csx`
+- **C++** — `cpp`, `cc`, `cp`, `cxx`, `c++`, `C`, `h`, `hh`, `hpp`, `hxx`, `h++`, `inl`, `ipp`
+- **C** — `c`, `h`
+- **CSS** — `css`, `css.erb`, `css.liquid`
+- **Clojure** — `clj`, `cljc`, `cljs`, `edn`
+- **D** — `d`, `di`
+- **Diff** — `diff`, `patch`
+- **Erlang** — `erl`, `hrl`, `Emakefile`, `emakefile`, `escript`
+- **HTML (Erlang)** — `yaws`
+- **Git Attributes** — `attributes`, `gitattributes`, `.gitattributes`
+- **Git Commit** — `COMMIT_EDITMSG`, `MERGE_MSG`, `TAG_EDITMSG`
+- **Git Config** — `gitconfig`, `.gitconfig`, `.gitmodules`
+- **Git Ignore** — `exclude`, `gitignore`, `.gitignore`
+- **Git Link** — `.git`
+- **Git Log** — `gitlog`
+- **Git Mailmap** — `.mailmap`, `mailmap`
+- **Git Rebase Todo** — `git-rebase-todo`
+- **Go** — `go`
+- **Graphviz (DOT)** — `dot`, `DOT`, `gv`
+- **Groovy** — `groovy`, `gvy`, `gradle`, `Jenkinsfile`
+- **HTML** — `html`, `htm`, `shtml`, `xhtml`
+- **Haskell** — `hs`
+- **Literate Haskell** — `lhs`
+- **JSON** — `json`, `sublime-settings`, `sublime-menu`, `sublime-keymap`, `sublime-mousemap`, `sublime-theme`, `sublime-build`, `sublime-project`, `sublime-completions`, `sublime-commands`, `sublime-macro`, `sublime-color-scheme`, `ipynb`, `Pipfile.lock`
+- **Java Server Page (JSP)** — `jsp`
+- **Java** — `java`, `bsh`
+- **Java Properties** — `properties`
+- **JavaScript** — `js`, `htc`
+- **BibTeX** — `bib`
+- **LaTeX** — `tex`, `ltx`
+- **TeX** — `sty`, `cls`
+- **Lisp** — `lisp`, `cl`, `clisp`, `l`, `mud`, `el`, `scm`, `ss`, `lsp`, `fasl`, `sld`
+- **Lua** — `lua`
+- **Makefile** — `make`, `GNUmakefile`, `makefile`, `Makefile`, `makefile.am`, `Makefile.am`, `makefile.in`, `Makefile.in`, `OCamlMakefile`, `mak`, `mk`
+- **Markdown** — `md`, `mdown`, `markdown`, `markdn`
+- **MATLAB** — `matlab`
+- **OCaml** — `ml`, `mli`
+- **OCamllex** — `mll`
+- **OCamlyacc** — `mly`
+- **Objective-C++** — `mm`, `M`, `h`
+- **Objective-C** — `m`, `h`
+- **PHP** — `php`, `php3`, `php4`, `php5`, `php7`, `phps`, `phpt`, `phtml`
+- **Pascal** — `pas`, `p`, `dpr`
+- **Perl** — `pl`, `pc`, `pm`, `pmc`, `pod`, `t`
+- **Python** — `py`, `py3`, `pyw`, `pyi`, `pyx`, `pyx.in`, `pxd`, `pxd.in`, `pxi`, `pxi.in`, `rpy`, `cpy`, `SConstruct`, `Sconstruct`, `sconstruct`, `SConscript`, `gyp`, `gypi`, `Snakefile`, `vpy`, `wscript`, `bazel`, `bzl`
+- **R** — `R`, `r`, `Rprofile`
+- **Rd (R Documentation)** — `rd`
+- **HTML (Rails)** — `rails`, `rhtml`, `erb`, `html.erb`
+- **JavaScript (Rails)** — `js.erb`
+- **Ruby Haml** — `haml`, `sass`
+- **Ruby on Rails** — `rxml`, `builder`
+- **SQL (Rails)** — `erbsql`, `sql.erb`
+- **Regular Expression** — `re`
+- **reStructuredText** — `rst`, `rest`
+- **Ruby** — `rb`, `Appfile`, `Appraisals`, `Berksfile`, `Brewfile`, `capfile`, `cgi`, `Cheffile`, `config.ru`, `Deliverfile`, `Fastfile`, `fcgi`, `Gemfile`, `gemspec`, `Guardfile`, `irbrc`, `jbuilder`, `Podfile`, `podspec`, `prawn`, `rabl`, `rake`, `Rakefile`, `Rantfile`, `rbx`, `rjs`, `ruby.rail`, `Scanfile`, `simplecov`, `Snapfile`, `thor`, `Thorfile`, `Vagrantfile`
+- **Rust** — `rs`
+- **SQL** — `sql`, `ddl`, `dml`
+- **Scala** — `scala`, `sbt`, `sc`
+- **Bourne Again Shell (bash)** — `sh`, `bash`, `zsh`, `ash`, `.bash_aliases`, `.bash_completions`, `.bash_functions`, `.bash_login`, `.bash_logout`, `.bash_profile`, `.bash_variables`, `.bashrc`, `.profile`, `.textmate_init`, `.zlogin`, `.zlogout`, `.zprofile`, `.zshenv`, `.zshrc`, `PKGBUILD`, `ebuild`, `eclass`
+- **HTML (Tcl)** — `adp`
+- **Tcl** — `tcl`
+- **Textile** — `textile`
+- **XML** — `xml`, `xsd`, `xslt`, `tld`, `dtml`, `rng`, `rss`, `opml`, `svg`, `xaml`
+- **YAML** — `yaml`, `yml`, `sublime-syntax`
+- **AWK** — `awk`
+- **Ada** — `adb`, `ads`, `gpr`
+- **Apache Conf** — `envvars`, `htaccess`, `HTACCESS`, `htgroups`, `HTGROUPS`, `htpasswd`, `HTPASSWD`, `.htaccess`, `.HTACCESS`, `.htgroups`, `.HTGROUPS`, `.htpasswd`, `.HTPASSWD`
+- **AsciiDoc (Asciidoctor)** — `adoc`, `ad`, `asciidoc`
+- **ARM Assembly** — `s`, `S`
+- **x86_64 Assembly** — `yasm`, `nasm`, `asm`, `inc`, `mac`
+- **CFML** — `cfml`, `cfm`, `cfc`
+- **CMake C Header** — `h.in`
+- **CMake C++ Header** — `hh.in`, `hpp.in`, `hxx.in`, `h++.in`
+- **CMake** — `CMakeLists.txt`, `cmake`
+- **CMakeCache** — `CMakeCache.txt`
+- **COBOL** — `ccp`, `scbl`, `cbl`, `cob`, `dds`, `wks`, `pco`
+- **dir** — `dir`
+- **jcl** — `jcl`
+- **Separated Values** — `csv`
+- **Tab Separated Values** — `tsv`
+- **CUE** — `cue`
+- **Cabal** — `cabal`
+- **Caddyfile** — `Caddyfile`
+- **CoffeeScript** — `coffee`, `Cakefile`, `coffee.erb`, `cson`
+- **CpuInfo** — `cpuinfo`
+- **Crontab** — `tab`, `crontab`, `cron.d`
+- **Crystal** — `cr`
+- **Dart** — `dart`
+- **Dockerfile** — `Dockerfile`, `dockerfile`, `.Dockerfile`
+- **DotENV** — `.env`, `.env.dist`, `.env.local`, `.env.sample`, `.env.example`, `.env.template`, `.env.test`, `.env.test.local`, `.env.testing`, `.env.dev`, `.env.development`, `.env.development.local`, `.env.prod`, `.env.production`, `.env.production.local`, `.env.dusk.local`, `.env.staging`, `.env.default`, `.env.defaults`, `.envrc`, `.flaskenv`, `env`, `env.example`, `env.sample`, `env.template`
+- **Elixir** — `ex`, `exs`
+- **HTML (EEx)** — `html.eex`, `html.leex`
+- **Regular Expressions (Elixir)** — `ex.re`
+- **Elm** — `elm`
+- **Email** — `eml`, `msg`, `mbx`, `mboxz`
+- **F#** — `fs`, `fsi`, `fsx`
+- **Fish** — `fish`
+- **Fortran (Fixed Form)** — `f`, `F`, `f77`, `F77`, `for`, `FOR`, `fpp`, `FPP`
+- **Fortran (Modern)** — `f90`, `F90`, `f95`, `F95`, `f03`, `F03`, `f08`, `F08`
+- **Fortran Namelist** — `namelist`
+- **fstab** — `fstab`, `crypttab`, `mtab`
+- **GDScript (Godot Engine)** — `gd`
+- **GLSL** — `vs`, `fs`, `gs`, `vsh`, `fsh`, `gsh`, `vshader`, `fshader`, `gshader`, `vert`, `frag`, `geom`, `tesc`, `tese`, `comp`, `glsl`, `mesh`, `task`, `rgen`, `rint`, `rahit`, `rchit`, `rmiss`, `rcall`
+- **Gomod** — `go.mod`, `go.work`
+- **Gosum** — `go.sum`
+- **GraphQL** — `graphql`, `graphqls`, `gql`
+- **Groff/troff** — `groff`, `troff`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`
+- **group** — `group`
+- **HTML (Twig)** — `twig`, `html.twig`
+- **INI** — `ini`, `INI`, `inf`, `INF`, `reg`, `REG`, `lng`, `cfg`, `CFG`, `desktop`, `url`, `URL`, `.editorconfig`, `.coveragerc`, `.pylintrc`, `.gitlint`, `.hgrc`, `hgrc`
+- **Idris** — `idr`
+- **JavaScript (Babel)** — `js`, `mjs`, `jsx`, `babel`, `es6`, `cjs`
+- **HTML (Jinja2)** — `htm.j2`, `html.j2`, `xhtml.j2`, `xml.j2`
+- **Jinja2** — `j2`, `jinja2`, `jinja`
+- **jsonnet** — `jsonnet`, `libsonnet`, `libjsonnet`
+- **Julia** — `jl`
+- **Kotlin** — `kt`, `kts`
+- **Less** — `less`, `css.less`
+- **LLVM** — `ll`
+- **Lean 4** — `lean`
+- **LiveScript** — `ls`, `Slakefile`, `ls.erb`
+- **Manpage** — `man`
+- **MediaWiki** — `mediawiki`, `wikipedia`, `wiki`
+- **MemInfo** — `meminfo`
+- **NSIS** — `nsi`, `nsh`, `bnsi`, `bnsh`, `nsdinc`
+- **nginx** — `conf.erb`, `conf`, `nginx.conf`, `mime.types`, `fastcgi_params`, `scgi_params`, `uwsgi_params`
+- **Nim** — `nim`, `nims`, `nimble`
+- **Ninja** — `ninja`
+- **Nix** — `nix`
+- **orgmode** — `org`
+- **passwd** — `passwd`
+- **PowerShell** — `ps1`, `psm1`, `psd1`
+- **Protocol Buffer** — `proto`, `protobuf`, `protodevel`
+- **Protocol Buffer (TEXT)** — `pb.txt`, `proto.text`, `textpb`, `pbtxt`, `prototxt`, `textproto`
+- **Puppet** — `pp`, `epp`
+- **PureScript** — `purs`
+- **QML** — `qml`, `qmlproject`
+- **Racket** — `rkt`
+- **Rego** — `rego`
+- **Requirements.txt** — `requirements.txt`, `requirements.in`, `pip`
+- **resolv** — `resolv.conf`
+- **Robot Framework** — `robot`, `resource`
+- **SCSS** — `scss`
+- **Sass** — `sass`
+- **Salt State (SLS)** — `sls`
+- **SML** — `sml`, `cm`, `sig`
+- **Ruby Slim** — `slim`, `skim`
+- **VHDL** — `vhd`, `vhdl`, `vho`, `vht`
+- **Strace** — `strace`
+- **Stylus** — `styl`, `stylus`
+- **Solidity** — `sol`
+- **Vyper** — `vy`
+- **JQ** — `jq`
+- **Svelte** — `svlt`, `svelte`
+- **Swift** — `swift`
+- **SystemVerilog** — `sv`, `v`, `svh`, `vh`
+- **TOML** — `toml`, `tml`, `Cargo.lock`, `Gopkg.lock`, `Pipfile`, `pdm.lock`, `poetry.lock`, `uv.lock`
+- **JSON (Terraform)** — `tfstate`
+- **Terraform** — `tf`, `tfvars`, `hcl`
+- **Todo.txt** — `todo.txt`, `done.txt`
+- **TypeScript** — `ts`, `mts`, `cts`
+- **TypeScriptReact** — `tsx`
+- **Verilog** — `v`, `V`
+- **VimHelp** — `vimhelp`
+- **VimL** — `vim`, `vimrc`, `gvimrc`, `.vimrc`, `.gvimrc`, `.exrc`, `.nvimrc`, `_vimrc`, `_gvimrc`, `_exrc`
+- **Vue Component** — `vue`
+- **Zig** — `zig`, `zon`
+- **debsources** — `sources.list`
+- **Command Help** — `cmd-help`, `help`
+- **gnuplot** — `gp`, `gpl`, `gnuplot`, `gnu`, `plot`, `plt`
+- **Hosts File** — `hosts`
+- **HTTP Request and Response** — `http`
+- **log** — `log`
+- **Highlight non-printables** — `show-nonprintable`
+- **Authorized Keys** — `authorized_keys`, `pub`, `authorized_keys2`
+- **Known Hosts** — `known_hosts`, `known_hosts.old`
+- **SSH Config** — `ssh_config`
+- **SSHD Config** — `sshd_config`
+- **Odin** — `odin`
+- **syslog** — `syslog`
+- **Typst** — `typ`
+- **varlink** — `varlink`
+- **WGSL** — `wgsl`
