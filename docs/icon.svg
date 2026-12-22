@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Slate Editor</title>
+<defs>
+<linearGradient id="base" x2="0.7" y2="1"><stop stop-color="#214766"/><stop offset="1" stop-color="#0a182e"/></linearGradient>
+<linearGradient id="ink" x2="0.3" y2="1"><stop stop-color="#9affef"/><stop offset="1" stop-color="#13bba9"/></linearGradient>
+</defs>
+<rect x="16" y="23" width="480" height="477" rx="121" fill="#0a182e"/>
+<rect x="16" y="12" width="480" height="477" rx="121" fill="url(#base)"/>
+<rect x="19" y="15" width="474" height="471" rx="118" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="5"/>
+
+<path fill="#041526" opacity=".45" d="M132 137Q132 104 165 104H302L391 193V389Q391 418 362 418H164Q132 418 132 386Z"/>
+<path fill="url(#ink)" d="M120 119Q120 86 153 86H292L382 176V373Q382 405 350 405H152Q120 405 120 373Z"/>
+<path fill="#008588" d="M292 86V151Q292 176 317 176H382Z"/>
+<path fill="none" stroke="#102e46" stroke-width="28" stroke-linejoin="round" stroke-linecap="round" d="M195 211L247 260L195 309M281 309H321"/>
+</svg>

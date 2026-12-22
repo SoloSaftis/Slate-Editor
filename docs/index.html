@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slate Editor: a keyboard-first text editor for Linux</title>
+<meta name="description" content="Slate Editor is a Linux text editor with multiple selections, side-by-side splits, project search, 190 detected syntaxes and 44 built-in themes.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><img src="icon.svg" alt="" width="28" height="28">Slate Editor</a>
+  <nav aria-label="On this page">
+    <a href="#what">What it does</a>
+    <a href="#control">Automation</a>
+    <a href="#start">Get it</a>
+    <a href="https://github.com/SoloSaftis/Slate-Editor">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="kicker">Version 0.6.0 · Linux · source-available</p>
+    <h1>Edit, split and search a project<br>without leaving the keyboard.</h1>
+    <p class="lead">Slate Editor is a text editor for Linux. Edit with multiple selections, open files side by side, jump to definitions and search the whole project. It recognises 190 kinds of files and comes with 44 built-in themes.</p>
+    <p class="actions">
+      <a class="button main" href="https://github.com/SoloSaftis/Slate-Editor/releases/latest">Download for Linux</a>
+      <a class="button" href="https://github.com/SoloSaftis/Slate-Editor">See the source</a>
+    </p>
+    <figure class="shot">
+      <picture>
+        <source srcset="preview.png" media="(prefers-color-scheme: dark)">
+        <img src="light.png" width="1100" height="720" alt="Slate Editor with a small sample project: open files and folders on the left, code in the middle and a minimap on the right.">
+      </picture>
+      <figcaption>A small sample project. This page shows Slate in a light or dark scheme to match your system.</figcaption>
+    </figure>
+  </section>
+
+  <section id="what" class="band">
+    <h2>What it does</h2>
+    <div class="grid">
+      <article>
+        <h3>Many selections at once</h3>
+        <p>Ctrl+D adds the next match. Ctrl+K, then Ctrl+D skips the latest match without dropping the selections you already have.</p>
+      </article>
+      <article>
+        <h3>Side by side</h3>
+        <p>Ctrl+click a tab or file to open it beside the one you are in, or start with <code>slate-editor --split first.rs second.rs</code> to compare two files.</p>
+      </article>
+      <article>
+        <h3>Find your way around</h3>
+        <p>F12 goes to a definition, Ctrl+F12 opens it in a split, Ctrl+Shift+R searches project symbols and Shift+F12 lists references. Lookup goes by name, so it can miss some forms or find unrelated ones.</p>
+      </article>
+      <article>
+        <h3>190 kinds of files</h3>
+        <p>Slate picks the syntax from the file name, extension or shebang line. Very large files open as plain text to keep things quick, without changing their content.</p>
+      </article>
+      <article>
+        <h3>44 themes, or your desktop's</h3>
+        <p>Follow your KDE Plasma colours, pick an installed scheme, or choose from 44 built-in themes. Each one colours the whole window. UI size goes from 85% to 140%.</p>
+      </article>
+      <article>
+        <h3>Small things that help</h3>
+        <p>A minimap drawn from the real text, panels you can resize, Ctrl+Shift+T to reopen a closed tab with its unsaved edits, and a built-in guide on F1.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="control" class="split">
+    <div>
+      <h2>Automation, on your terms</h2>
+      <p>Slate has a local MCP server, so an AI tool or script on your computer can open files, read and edit text and work the editor while you watch.</p>
+    </div>
+    <ul class="checks">
+      <li>The HTTP listener is off until you choose Start server, and it listens only on your own computer at <code>127.0.0.1</code>.</li>
+      <li>Each start makes a new private session token; stopping the server or quitting the app makes it invalid. Requests from browser pages are refused.</li>
+      <li>You can also launch a separate session over standard input and output, with no network port at all, in the background or in its own window.</li>
+      <li>It runs as your user and can reach your files, so use a trusted client with approval controls. <a href="https://github.com/SoloSaftis/Slate-Editor/blob/main/docs/MCP.md">Setup and tools</a>.</li>
+    </ul>
+  </section>
+
+  <section id="start" class="band">
+    <h2>Get it</h2>
+    <ol class="steps">
+      <li><b>Download</b> <code>slate-editor-0.6.0-1-x86_64.pkg.tar.zst</code> and <code>SHA256SUMS</code> from the <a href="https://github.com/SoloSaftis/Slate-Editor/releases/latest">latest release</a> into the same folder, and check them with <code>sha256sum -c SHA256SUMS</code>.</li>
+      <li><b>Install it</b> on Arch Linux, CachyOS, EndeavourOS or Manjaro with <code>sudo pacman -U ./slate-editor-0.6.0-1-x86_64.pkg.tar.zst</code>.</li>
+      <li><b>Open something.</b> Start Slate from your desktop, or run <code>slate-editor PATH</code> with a file or folder.</li>
+    </ol>
+    <p class="muted">Needs a graphical session with OpenGL, X11 or Wayland and a working desktop portal for file dialogs. On Ubuntu, Debian, Fedora, openSUSE, Alpine and others you build it from source with stable Rust: see the <a href="https://github.com/SoloSaftis/Slate-Editor#install-on-linux">install steps</a>. The package is unsigned. Only CachyOS x86-64 was tested; other distributions are not verified yet.</p>
+  </section>
+
+  <section class="split">
+    <div>
+      <h2>Licence</h2>
+      <p>Slate Editor is source-available under the Functional Source License (FSL-1.1-ALv2). You may use, change and share it for anything except a competing commercial product or service. Each version becomes Apache 2.0 two years after its release.</p>
+    </div>
+    <p class="actions end"><a class="button" href="https://github.com/SoloSaftis/Slate-Editor/blob/main/LICENSE.md">Read the licence</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Slate Editor by SoloSaftis · <a href="https://github.com/SoloSaftis/Slate-Editor">GitHub</a> · <a href="https://github.com/SoloSaftis/Slate-Editor/issues">Report a problem</a></p>
+  <p class="muted">KDE Plasma is a name of its maker; Slate Editor is not made by it.</p>
+</footer>
+</body>
+</html>
